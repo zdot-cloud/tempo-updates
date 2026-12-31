@@ -1,1 +1,1 @@
-{"notes":"Update server connection fixed, Sign in with Google added, sign-in reload fixed.","patch":false,"sha256":"d3981d2d2beb206bbe9996a81ae680e45b6a68372854e244369b65f44ec6d133","url":"https://github.com/zdot-cloud/tempo/releases/download/v1.9.2/Tempo-1.9.2-full.zip","version":"1.9.2"}
+{"notes": "Sign in with Google is live (Firebase), email sign-in connected.", "patch": false, "sha256": "d82b2a1cef47652be04489b53f860909f41b9967d65bd7be10f9b3450ebc3a2f", "url": "https://github.com/zdot-cloud/tempo/releases/download/v1.9.3/Tempo-1.9.3-full.zip", "version": "1.9.3"}
