@@ -1,1 +1,7 @@
-{"notes": "Sign in with Google is live (Firebase). Update install fixed.", "patch": false, "sha256": "7e01c65cae6345fc4745a6597d89eec87c2609bf9b7f191a7fc44edea7f4c30b", "url": "https://github.com/zdot-cloud/tempo/releases/download/v1.9.4/Tempo-1.9.4-full.zip", "version": "1.9.4"}
+{
+  "notes": "Setup wizard with install-location choice. Fixed window opening and Google sign-in redirect.",
+  "patch": false,
+  "sha256": "d5c5b3eca7b9727d0423d1a2dda1aa65e48d16789e8ff4cee3fb9e072247504b",
+  "url": "https://github.com/zdot-cloud/tempo/releases/download/v1.9.5/Tempo-1.9.5-full.zip",
+  "version": "1.9.5"
+}
