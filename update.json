@@ -1,7 +1,7 @@
 {
-  "notes": "Setup wizard with install-location choice. Fixed window opening and Google sign-in redirect.",
-  "patch": false,
-  "sha256": "d5c5b3eca7b9727d0423d1a2dda1aa65e48d16789e8ff4cee3fb9e072247504b",
-  "url": "https://github.com/zdot-cloud/tempo/releases/download/v1.9.5/Tempo-1.9.5-full.zip",
-  "version": "1.9.5"
+  "notes": "Removed the New badge next to Features.",
+  "patch": true,
+  "sha256": "0c61c76c71220a571edc3fd7a481868d3bf7d29e52396b5363842c7c69f1e64c",
+  "url": "https://github.com/zdot-cloud/tempo/releases/download/v1.9.5.1/Tempo-update-1.9.5.1.zip",
+  "version": "1.9.5.1"
 }
